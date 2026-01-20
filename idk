@@ -3,7 +3,7 @@
 
 -- Instances:
 
-local ScreenGui = Instance.new("ScreenGui")
+local OpenButton = Instance.new("TextButton")
 local TextLabel = Instance.new("TextLabel")
 local Frame = Instance.new("Frame")
 local changespeed = Instance.new("TextButton")
@@ -14,14 +14,24 @@ local changejp = Instance.new("TextButton")
 local TextButton_4 = Instance.new("TextButton")
 local TextButton_5 = Instance.new("TextButton")
 local TextButton_6 = Instance.new("TextButton")
-local OpenButton = Instance.new("TextButton")
 
 --Properties:
 
-ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
-ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+OpenButton.Name = "OpenButton"
+OpenButton.Parent = game.StarterGui.ScreenGui
+OpenButton.BackgroundColor3 = Color3.fromRGB(13, 57, 204)
+OpenButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+OpenButton.BorderSizePixel = 0
+OpenButton.Position = UDim2.new(0.0307850186, 0, 0.477598578, 0)
+OpenButton.Size = UDim2.new(0, 133, 0, 50)
+OpenButton.Font = Enum.Font.Bangers
+OpenButton.Text = "hAx"
+OpenButton.TextColor3 = Color3.fromRGB(19, 255, 15)
+OpenButton.TextScaled = true
+OpenButton.TextSize = 14.000
+OpenButton.TextWrapped = true
 
-TextLabel.Parent = ScreenGui
+TextLabel.Parent = game.StarterGui.ScreenGui
 TextLabel.Active = true
 TextLabel.BackgroundColor3 = Color3.fromRGB(0, 45, 209)
 TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
@@ -131,23 +141,30 @@ TextButton_6.Font = Enum.Font.SourceSans
 TextButton_6.TextColor3 = Color3.fromRGB(0, 0, 0)
 TextButton_6.TextSize = 14.000
 
-OpenButton.Name = "OpenButton"
-OpenButton.Parent = ScreenGui
-OpenButton.BackgroundColor3 = Color3.fromRGB(13, 57, 204)
-OpenButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
-OpenButton.BorderSizePixel = 0
-OpenButton.Position = UDim2.new(0.0307850186, 0, 0.477598578, 0)
-OpenButton.Size = UDim2.new(0, 133, 0, 50)
-OpenButton.Font = Enum.Font.Bangers
-OpenButton.Text = "hAx"
-OpenButton.TextColor3 = Color3.fromRGB(19, 255, 15)
-OpenButton.TextScaled = true
-OpenButton.TextSize = 14.000
-OpenButton.TextWrapped = true
-
 -- Scripts:
 
-local function ASHTTRB_fake_script() -- TextLabel.Script 
+local function KYGYJ_fake_script() -- OpenButton.Script 
+	local script = Instance.new('Script', OpenButton)
+
+	OpenButton = script.Parent
+	OpenButton.Active = true
+	OpenButton.Selectable = true
+	OpenButton.Draggable = true
+	OpenButton.Maximizable = true
+	
+end
+coroutine.wrap(KYGYJ_fake_script)()
+local function UEUJEJ_fake_script() -- OpenButton.LocalScript 
+	local script = Instance.new('LocalScript', OpenButton)
+
+	local  TextLabel = script.Parent.Parent.TextLabel
+	
+	script.Parent.MouseButton1Click:Connect(function()
+		TextLabel.Visible = not TextLabel.Visible
+	end)
+end
+coroutine.wrap(UEUJEJ_fake_script)()
+local function FHVV_fake_script() -- TextLabel.Script 
 	local script = Instance.new('Script', TextLabel)
 
 	local textLabel = script.Parent
@@ -157,8 +174,8 @@ local function ASHTTRB_fake_script() -- TextLabel.Script
 	OpenButton.Draggable = true
 	OpenButton.Maximizable = true
 end
-coroutine.wrap(ASHTTRB_fake_script)()
-local function JMPPHNG_fake_script() -- changespeed.LocalScript 
+coroutine.wrap(FHVV_fake_script)()
+local function SDXJSPZ_fake_script() -- changespeed.LocalScript 
 	local script = Instance.new('LocalScript', changespeed)
 
 	local Players = game:GetService("Players")
@@ -188,8 +205,8 @@ local function JMPPHNG_fake_script() -- changespeed.LocalScript
 		end
 	end)
 end
-coroutine.wrap(JMPPHNG_fake_script)()
-local function OYOVM_fake_script() -- changejp.LocalScript 
+coroutine.wrap(SDXJSPZ_fake_script)()
+local function EDAQH_fake_script() -- changejp.LocalScript 
 	local script = Instance.new('LocalScript', changejp)
 
 	local Players = game:GetService("Players")
@@ -224,25 +241,4 @@ local function OYOVM_fake_script() -- changejp.LocalScript
 		end
 	end)
 end
-coroutine.wrap(OYOVM_fake_script)()
-local function CAMQPGB_fake_script() -- OpenButton.Script 
-	local script = Instance.new('Script', OpenButton)
-
-	OpenButton = script.Parent
-	OpenButton.Active = true
-	OpenButton.Selectable = true
-	OpenButton.Draggable = true
-	OpenButton.Maximizable = true
-	
-end
-coroutine.wrap(CAMQPGB_fake_script)()
-local function BHWZOQU_fake_script() -- OpenButton.LocalScript 
-	local script = Instance.new('LocalScript', OpenButton)
-
-	local  TextLabel = script.Parent.Parent.TextLabel
-	
-	script.Parent.MouseButton1Click:Connect(function()
-		TextLabel.Visible = not TextLabel.Visible
-	end)
-end
-coroutine.wrap(BHWZOQU_fake_script)()
+coroutine.wrap(EDAQH_fake_script)()
