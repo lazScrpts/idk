@@ -1,0 +1,248 @@
+-- Gui to Lua
+-- Version: 3.2
+
+-- Instances:
+
+local ScreenGui = Instance.new("ScreenGui")
+local TextLabel = Instance.new("TextLabel")
+local Frame = Instance.new("Frame")
+local changespeed = Instance.new("TextButton")
+local TextButton = Instance.new("TextButton")
+local TextButton_2 = Instance.new("TextButton")
+local TextButton_3 = Instance.new("TextButton")
+local changejp = Instance.new("TextButton")
+local TextButton_4 = Instance.new("TextButton")
+local TextButton_5 = Instance.new("TextButton")
+local TextButton_6 = Instance.new("TextButton")
+local OpenButton = Instance.new("TextButton")
+
+--Properties:
+
+ScreenGui.Parent = game.Players.LocalPlayer:WaitForChild("PlayerGui")
+ScreenGui.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+
+TextLabel.Parent = ScreenGui
+TextLabel.Active = true
+TextLabel.BackgroundColor3 = Color3.fromRGB(0, 45, 209)
+TextLabel.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextLabel.BorderSizePixel = 0
+TextLabel.Position = UDim2.new(0.447807938, 0, 0.323476702, 0)
+TextLabel.Size = UDim2.new(0, 200, 0, 47)
+TextLabel.Visible = false
+TextLabel.Font = Enum.Font.Unknown
+TextLabel.Text = "hAx"
+TextLabel.TextColor3 = Color3.fromRGB(52, 255, 29)
+TextLabel.TextScaled = true
+TextLabel.TextSize = 14.000
+TextLabel.TextWrapped = true
+
+Frame.Parent = TextLabel
+Frame.BackgroundColor3 = Color3.fromRGB(252, 172, 102)
+Frame.BorderColor3 = Color3.fromRGB(0, 0, 0)
+Frame.BorderSizePixel = 0
+Frame.Position = UDim2.new(0.0350000001, 0, 1, 0)
+Frame.Size = UDim2.new(0, 183, 0, 265)
+
+changespeed.Name = "change speed"
+changespeed.Parent = TextLabel
+changespeed.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+changespeed.BorderColor3 = Color3.fromRGB(0, 0, 0)
+changespeed.BorderSizePixel = 0
+changespeed.Position = UDim2.new(0.104999997, 0, 1.25531912, 0)
+changespeed.Size = UDim2.new(0, 71, 0, 50)
+changespeed.Font = Enum.Font.Unknown
+changespeed.Text = "change speed"
+changespeed.TextColor3 = Color3.fromRGB(0, 0, 0)
+changespeed.TextScaled = true
+changespeed.TextSize = 14.000
+changespeed.TextWrapped = true
+
+TextButton.Parent = TextLabel
+TextButton.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.BorderSizePixel = 0
+TextButton.Position = UDim2.new(0.104999997, 0, 2.59574461, 0)
+TextButton.Size = UDim2.new(0, 71, 0, 50)
+TextButton.Font = Enum.Font.SourceSans
+TextButton.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton.TextSize = 14.000
+
+TextButton_2.Parent = TextLabel
+TextButton_2.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_2.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_2.BorderSizePixel = 0
+TextButton_2.Position = UDim2.new(0.104999997, 0, 3.95744681, 0)
+TextButton_2.Size = UDim2.new(0, 71, 0, 50)
+TextButton_2.Font = Enum.Font.SourceSans
+TextButton_2.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_2.TextSize = 14.000
+
+TextButton_3.Parent = TextLabel
+TextButton_3.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_3.BorderSizePixel = 0
+TextButton_3.Position = UDim2.new(0.104999997, 0, 5.27659559, 0)
+TextButton_3.Size = UDim2.new(0, 71, 0, 50)
+TextButton_3.Font = Enum.Font.SourceSans
+TextButton_3.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_3.TextSize = 14.000
+
+changejp.Name = "change jp"
+changejp.Parent = TextLabel
+changejp.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+changejp.BorderColor3 = Color3.fromRGB(0, 0, 0)
+changejp.BorderSizePixel = 0
+changejp.Position = UDim2.new(0.540000021, 0, 1.27659571, 0)
+changejp.Size = UDim2.new(0, 71, 0, 50)
+changejp.Font = Enum.Font.Unknown
+changejp.Text = "change jp"
+changejp.TextColor3 = Color3.fromRGB(0, 0, 0)
+changejp.TextScaled = true
+changejp.TextSize = 14.000
+changejp.TextWrapped = true
+
+TextButton_4.Parent = TextLabel
+TextButton_4.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_4.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_4.BorderSizePixel = 0
+TextButton_4.Position = UDim2.new(0.540000021, 0, 2.61702132, 0)
+TextButton_4.Size = UDim2.new(0, 71, 0, 50)
+TextButton_4.Font = Enum.Font.SourceSans
+TextButton_4.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_4.TextSize = 14.000
+
+TextButton_5.Parent = TextLabel
+TextButton_5.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_5.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_5.BorderSizePixel = 0
+TextButton_5.Position = UDim2.new(0.540000021, 0, 3.97872329, 0)
+TextButton_5.Size = UDim2.new(0, 71, 0, 50)
+TextButton_5.Font = Enum.Font.SourceSans
+TextButton_5.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_5.TextSize = 14.000
+
+TextButton_6.Parent = TextLabel
+TextButton_6.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+TextButton_6.BorderColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_6.BorderSizePixel = 0
+TextButton_6.Position = UDim2.new(0.540000021, 0, 5.29787254, 0)
+TextButton_6.Size = UDim2.new(0, 71, 0, 50)
+TextButton_6.Font = Enum.Font.SourceSans
+TextButton_6.TextColor3 = Color3.fromRGB(0, 0, 0)
+TextButton_6.TextSize = 14.000
+
+OpenButton.Name = "OpenButton"
+OpenButton.Parent = ScreenGui
+OpenButton.BackgroundColor3 = Color3.fromRGB(13, 57, 204)
+OpenButton.BorderColor3 = Color3.fromRGB(0, 0, 0)
+OpenButton.BorderSizePixel = 0
+OpenButton.Position = UDim2.new(0.0307850186, 0, 0.477598578, 0)
+OpenButton.Size = UDim2.new(0, 133, 0, 50)
+OpenButton.Font = Enum.Font.Bangers
+OpenButton.Text = "hAx"
+OpenButton.TextColor3 = Color3.fromRGB(19, 255, 15)
+OpenButton.TextScaled = true
+OpenButton.TextSize = 14.000
+OpenButton.TextWrapped = true
+
+-- Scripts:
+
+local function ASHTTRB_fake_script() -- TextLabel.Script 
+	local script = Instance.new('Script', TextLabel)
+
+	local textLabel = script.Parent
+	OpenButton = script.Parent
+	OpenButton.Active = true
+	OpenButton.Selectable = true
+	OpenButton.Draggable = true
+	OpenButton.Maximizable = true
+end
+coroutine.wrap(ASHTTRB_fake_script)()
+local function JMPPHNG_fake_script() -- changespeed.LocalScript 
+	local script = Instance.new('LocalScript', changespeed)
+
+	local Players = game:GetService("Players")
+	local button = script.Parent
+	
+	local player = Players.LocalPlayer
+	local character = player.Character or player.CharacterAdded:Wait()
+	local humanoid = character:WaitForChild("Humanoid")
+	
+	local normalSpeed = 16
+	local fastSpeed = 50
+	local currentSpeed = normalSpeed
+	
+	button.MouseButton1Click:Connect(function()
+		if currentSpeed == normalSpeed then
+			-- Switch to fast
+			humanoid.WalkSpeed = fastSpeed
+			button.Text = "Stop Speed"
+			-- Optional: button.BackgroundColor3 = Color3.fromRGB(255, 100, 100)
+			currentSpeed = fastSpeed
+		else
+			-- Switch back to normal
+			humanoid.WalkSpeed = normalSpeed
+			button.Text = "Boost Speed"  -- or whatever you want
+			-- Optional: button.BackgroundColor3 = Color3.fromRGB(100, 100, 255)
+			currentSpeed = normalSpeed
+		end
+	end)
+end
+coroutine.wrap(JMPPHNG_fake_script)()
+local function OYOVM_fake_script() -- changejp.LocalScript 
+	local script = Instance.new('LocalScript', changejp)
+
+	local Players = game:GetService("Players")
+	local button = script.Parent
+	
+	local player = Players.LocalPlayer
+	local character = player.Character or player.CharacterAdded:Wait()
+	local humanoid = character:WaitForChild("Humanoid")
+	
+	local normalJumpPower = 7.2
+	local fastJumpPower = 100
+	local currentJumpPower = normalJumpPower
+	
+	button.MouseButton1Click:Connect(function()
+		if currentJumpPower == normalJumpPower then
+			-- Switch to fast
+			humanoid.JumpPower = 100
+			humanoid.JumpHeight = 100
+			humanoid.UseJumpPower = true
+			button.Text = "Stop jump"
+			-- Optional: button.BackgroundColor3 = Color3.fromRGB(255, 100, 100)
+			currentJumpPower = fastJumpPower
+		else
+			-- Switch back to normal
+			humanoid.WalkSpeed = normalJumpPower
+			humanoid.JumpPower = normalJumpPower
+			humanoid.JumpHeight = normalJumpPower
+			humanoid.UseJumpPower = true
+			button.Text = "Boost jump"  -- or whatever you want
+			-- Optional: button.BackgroundColor3 = Color3.fromRGB(100, 100, 255)
+			currentJumpPower = normalJumpPower
+		end
+	end)
+end
+coroutine.wrap(OYOVM_fake_script)()
+local function CAMQPGB_fake_script() -- OpenButton.Script 
+	local script = Instance.new('Script', OpenButton)
+
+	OpenButton = script.Parent
+	OpenButton.Active = true
+	OpenButton.Selectable = true
+	OpenButton.Draggable = true
+	OpenButton.Maximizable = true
+	
+end
+coroutine.wrap(CAMQPGB_fake_script)()
+local function BHWZOQU_fake_script() -- OpenButton.LocalScript 
+	local script = Instance.new('LocalScript', OpenButton)
+
+	local  TextLabel = script.Parent.Parent.TextLabel
+	
+	script.Parent.MouseButton1Click:Connect(function()
+		TextLabel.Visible = not TextLabel.Visible
+	end)
+end
+coroutine.wrap(BHWZOQU_fake_script)()
